@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin - La Cucina di Marzio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/admin.js" defer></script>
+</head>
+
+<body>
+  <!-- Cabeçalho da página de admin -->
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="index.html">La Cucina di Marzio</a>
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="index.html#ambiente">Ambiente</a></li>
+          <li><a href="index.html#cardapio">Cardápio</a></li>
+          <li><a href="index.html#visite">Visite-nos</a></li>
+          <li><a href="login.html">Entrar</a></li>
+          <li><a href="admin.html">Admin</a></li>
+          <li><a class="menu-cadastro" href="cadastro.html">Cadastre-se</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="faixa"></div>
+  </header>
+
+  <main class="admin">
+    <div class="container">
+
+      <!-- Formulário para cadastrar usuários -->
+      <div class="admin-topo">
+        <div class="cadastro-texto">
+          <h1>Admin</h1>
+          <p>Cadastre novos usuários informando nome e e-mail.</p>
+        </div>
+
+        <form class="formulario" id="form-usuario" novalidate>
+          <div class="campo">
+            <label for="nome">Nome do usuário</label>
+            <input type="text" id="nome" name="nome" autocomplete="off" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="off" required>
+          </div>
+
+          <div class="acoes">
+            <button class="botao" type="submit">Cadastrar</button>
+            <button class="botao botao-contorno" type="reset" id="btn-limpar">Limpar campos</button>
+          </div>
+
+          <p class="mensagem" id="mensagem" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <!-- Lista de usuários cadastrados -->
+      <section class="lista-usuarios" aria-labelledby="titulo-lista">
+        <h2 id="titulo-lista">Usuários cadastrados</h2>
+
+        <div class="lista-ferramentas">
+          <div class="pesquisa" role="search">
+            <div class="campo">
+              <label for="campo-pesquisa">Pesquisar em</label>
+              <select id="campo-pesquisa">
+                <option value="todos">Nome e e-mail</option>
+                <option value="nome">Nome</option>
+                <option value="email">E-mail</option>
+              </select>
+            </div>
+            <div class="campo campo-busca">
+              <label for="pesquisa">Termo da pesquisa</label>
+              <input type="search" id="pesquisa" autocomplete="off" placeholder="Digite para filtrar">
+            </div>
+          </div>
+
+          <button class="botao botao-contorno" type="button" id="btn-excluir-todos">Excluir todos</button>
+        </div>
+
+        <p class="lista-contador" id="contador" aria-live="polite"></p>
+
+        <ul class="usuarios" id="lista-usuarios"></ul>
+        <p class="lista-vazia" id="lista-vazia" hidden></p>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Rodapé da página de admin -->
+  <footer class="rodape">
+    <div class="faixa"></div>
+    <div class="container">
+
+      <nav>
+        <h2>Navegue</h2>
+        <ul>
+          <li><a href="index.html#ambiente">Ambiente</a></li>
+          <li><a href="index.html#cardapio">Cardápio</a></li>
+          <li><a href="cadastro.html">Cadastre-se</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Fale conosco</h2>
+        <ul>
+          <li>Email: <a href="mailto:contato@lacucinadimarzio.com">contato@lacucinadimarzio.com</a></li>
+          <li>Instagram: <a href="index.html">@lacucinadimarzio</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">2026 © La Cucina di Marzio</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar - La Cucina di Marzio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/login.js" defer></script>
+</head>
+
+<body>
+  <!-- Cabeçalho da página de login -->
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="index.html">La Cucina di Marzio</a>
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="index.html#ambiente">Ambiente</a></li>
+          <li><a href="index.html#cardapio">Cardápio</a></li>
+          <li><a href="index.html#visite">Visite-nos</a></li>
+          <li><a href="login.html">Entrar</a></li>
+          <li><a href="admin.html">Admin</a></li>
+          <li><a class="menu-cadastro" href="cadastro.html">Cadastre-se</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="faixa"></div>
+  </header>
+
+  <!-- Formulário de login -->
+  <main class="cadastro">
+    <div class="container">
+
+      <div class="cadastro-texto">
+        <h1>Entrar</h1>
+        <p>Acesse sua conta para receber novidades, promoções e fazer reservas com prioridade.</p>
+      </div>
+
+      <form class="formulario" id="form-login">
+
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" name="senha" autocomplete="current-password" required>
+        </div>
+
+        <button class="botao" type="submit">Entrar</button>
+
+        <p class="mensagem" id="mensagem" role="status" aria-live="polite"></p>
+
+        <p class="formulario-rodape">Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+      </form>
+
+    </div>
+  </main>
+
+  <!-- Rodapé da página de login -->
+  <footer class="rodape">
+    <div class="faixa"></div>
+    <div class="container">
+
+      <nav>
+        <h2>Navegue</h2>
+        <ul>
+          <li><a href="index.html#ambiente">Ambiente</a></li>
+          <li><a href="index.html#cardapio">Cardápio</a></li>
+          <li><a href="cadastro.html">Cadastre-se</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Fale conosco</h2>
+        <ul>
+          <li>Email: <a href="mailto:contato@lacucinadimarzio.com">contato@lacucinadimarzio.com</a></li>
+          <li>Instagram: <a href="index.html">@lacucinadimarzio</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">2026 © La Cucina di Marzio</p>
+  </footer>
+</body>
+</html>

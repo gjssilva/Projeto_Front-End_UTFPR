@@ -1,0 +1,335 @@
+/* Variáveis para cores e fontes. Resolvi renomear elas e bagunçou a lógica em algumas tags. */
+:root {
+  --principal: #C42D26;
+  --rodape: #98201A;
+  --fundo-cardapio: #3B1D0F;
+  --detalhes: #A8541F;
+  --itens: #F0A63A;
+  --fundo: #FBF3E2;
+  --texto: #2E1A10;
+  --texto-secundario: #6E4A36;
+
+  --fonte-titulo: "Fraunces", Georgia, "Times New Roman", serif;
+  --fonte-texto: "Karla", "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+html { font-size: 106.25%; }
+
+body {
+  font-family: var(--fonte-texto);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+img { display: block; max-width: 100%; background: var(--fundo); }
+
+a { color: var(--principal); }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--principal);
+  outline-offset: 3px;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--fundo-cardapio);
+  line-height: 1.15;
+}
+
+h2 { font-size: clamp(1.75rem, 3.5vw, 2.4rem); }
+
+.container { width: min(1100px, 100% - 2rem); margin-inline: auto; }
+
+.faixa {
+  height: 18px;
+  background-color: #fff;
+  background-image:
+    linear-gradient(90deg, rgba(179, 38, 30, .38) 50%, transparent 50%),
+    linear-gradient(rgba(179, 38, 30, .38) 50%, transparent 50%);
+  background-size: 18px 18px;
+}
+
+.botao {
+  display: inline-block;
+  padding: .8rem 1.6rem;
+  border: 2px solid var(--principal);
+  border-radius: 4px;
+  background: var(--principal);
+  color: #fff;
+  font: 700 1rem var(--fonte-texto);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover { background: var(--rodape); border-color: var(--rodape); }
+.botao-contorno { background: transparent; color: var(--principal); }
+.botao-contorno:hover { color: #fff; }
+
+/* Cabeçalho e menu */
+.cabecalho .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+.logo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--principal);
+  text-decoration: none;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem 1.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  padding-block: .25rem;
+  border-bottom: 2px solid transparent;
+  color: var(--texto);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] { color: var(--principal); border-color: var(--principal); }
+
+.menu a.menu-cadastro {
+  padding: .45rem 1.1rem;
+  border: 2px solid var(--principal);
+  border-radius: 4px;
+  color: var(--principal);
+}
+
+.menu a.menu-cadastro:hover { background: var(--principal); color: #fff; }
+
+.inicio { padding-block: 4rem 5rem; }
+
+.inicio .container {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.inicio h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); }
+
+.inicio p {
+  max-width: 46ch;
+  margin-block: 1.25rem 2rem;
+  color: var(--texto-secundario);
+  font-size: 1.15rem;
+}
+
+.inicio img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.secao { padding-block: 4.5rem; }
+.secao > .container > p { max-width: 62ch; margin-top: 1rem; color: var(--texto-secundario); }
+
+/* Ambiente */
+.imagens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.imagens img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.imagens figcaption { margin-top: .6rem; color: var(--texto-secundario); font-size: .95rem; }
+
+/* Cardápio */
+.secao-cardapio { background-color: var(--fundo-cardapio); color: var(--fundo); }
+.secao-cardapio h2 { color: var(--itens); }
+.secao-cardapio > .container > p { color: var(--fundo); }
+
+.cardapio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  margin-block: 2.5rem;
+}
+
+.cardapio h3 { color: var(--itens); font-size: 1.5rem; }
+.cardapio ul { margin-top: .75rem; padding: 0; list-style: none; }
+
+.cardapio li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 1rem;
+  padding-block: .9rem;
+  border-bottom: 1px dashed var(--detalhes);
+}
+
+.prato { font-weight: 700; }
+
+.ingredientes { grid-column: 1 / -1; font-size: .95rem; color: rgba(255, 249, 243, .8); }
+
+.secao-cardapio a { color: var(--itens); font-weight: 700; }
+.secao-cardapio a:focus-visible { outline-color: var(--itens); }
+
+/* Visite-nos */
+.info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.info-item { display: flex; gap: 1rem; align-items: flex-start; }
+.icone { flex: none; width: 36px; height: 36px; background: transparent; }
+.info-item h3 { margin-bottom: .25rem; font-size: 1.2rem; }
+
+/* Rodapé */
+.rodape { background: var(--rodape); color: #fff; }
+
+.rodape .container {
+  display: grid;
+  grid-template-columns: .5fr 1fr 1fr;
+  gap: 2rem;
+  padding-block: 3rem 2rem;
+}
+
+.rodape h2 { margin-bottom: .5rem; color: #fff; font-size: 1.3rem; }
+.rodape ul { padding: 0; list-style: none; }
+.rodape a { color: #fff; }
+.rodape a:focus-visible { outline-color: var(--itens); }
+
+.copyright { padding-bottom: 1.5rem; text-align: center; font-size: .9rem; opacity: .85; }
+
+/* Página de cadastro */
+.cadastro { padding-block: 4rem 5rem; }
+
+.cadastro .container {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.cadastro h1,
+.admin h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.cadastro-texto p { margin-block: 1rem 1.5rem; color: var(--texto-secundario); }
+.cadastro-texto ul { padding-left: 1.2rem; }
+.cadastro-texto li { margin-bottom: .5rem; }
+
+.formulario {
+  padding: 2rem;
+  border: 2px solid var(--principal);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.campo { display: flex; flex-direction: column; gap: .35rem; margin-bottom: 1.1rem; }
+.campo label { font-size: .95rem; font-weight: 700; }
+
+.campo input,
+.campo select {
+  padding: .7rem .85rem;
+  border: 1.5px solid #CDB5AE;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--texto);
+  font: inherit;
+}
+
+.campo input:focus,
+.campo select:focus { border-color: var(--principal); }
+.campos-duplos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.formulario .botao { width: 100%; }
+.formulario-rodape { margin-top: 1.25rem; text-align: center; font-size: .95rem; }
+
+/* Página Admin */
+.admin { padding-block: 4rem 5rem; }
+
+.admin-topo {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.admin-topo p { margin-block: 1rem 1.5rem; color: var(--texto-secundario); }
+
+.acoes { display: flex; flex-wrap: wrap; gap: .75rem; }
+.formulario .acoes .botao { width: auto; flex: 1 1 10rem; text-align: center; }
+
+.botao-pequeno { padding: .4rem .9rem; font-size: .9rem; }
+
+.mensagem { min-height: 1.5rem; margin-top: 1rem; font-size: .95rem; font-weight: 700; color: var(--detalhes); }
+.mensagem.erro { color: var(--principal); }
+
+.lista-usuarios { margin-top: 4rem; padding-top: 3rem; border-top: 1px dashed var(--detalhes); }
+
+.lista-ferramentas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.pesquisa { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; }
+.pesquisa .campo { margin-bottom: 0; }
+.pesquisa .campo-busca { min-width: min(18rem, 100%); }
+
+.lista-contador { margin-top: 1.5rem; color: var(--texto-secundario); font-size: .95rem; }
+
+.usuarios { margin-top: .75rem; padding: 0; list-style: none; }
+
+.usuarios li {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr 1.2fr auto;
+  gap: .5rem 1.25rem;
+  align-items: center;
+  margin-bottom: .75rem;
+  padding: .9rem 1.1rem;
+  border: 1.5px solid #CDB5AE;
+  border-left: 5px solid var(--principal);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.usuario-data { color: var(--texto-secundario); font-size: .9rem; }
+.usuario-nome { font-weight: 700; overflow-wrap: anywhere; }
+.usuario-email { overflow-wrap: anywhere; }
+
+.lista-vazia { margin-top: 1rem; padding: 1.5rem; border: 1.5px dashed var(--detalhes); border-radius: 4px; color: var(--texto-secundario); }
+
+@media (max-width: 820px) {
+  .usuarios li { grid-template-columns: 1fr; }
+  .usuarios li .botao { justify-self: start; }
+}
+
+@media (max-width: 820px) {
+  .inicio .container,
+  .cadastro .container,
+  .admin-topo,
+  .imagens,
+  .cardapio,
+  .info,
+  .rodape .container { grid-template-columns: 1fr; }
+
+  .inicio img { max-width: 420px; }
+}
+
+@media (max-width: 520px) {
+  .campos-duplos { grid-template-columns: 1fr; gap: 0; }
+  .formulario { padding: 1.25rem; }
+}
