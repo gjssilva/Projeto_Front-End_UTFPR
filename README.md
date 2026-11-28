@@ -7,6 +7,10 @@ Foram utilizadas as tecnologias HTML, CSS e JavaScript, além das APIs DOM (Docu
 
 A maior dificuldade na hora de fazer este projeto foi a parte do CSS, pois tive que usar muitos atributos específicos. Diria que em especial foi o padrão xadrez das toalhas, que tentei simular no cabeçalho e rodapé das páginas.
 
+Link do GitHub Pages:
+
+- https://gjssilva.github.io/Projeto_Front-End_UTFPR/
+
 Créditos para a criação do projeto:
 
 - https://www.italiaristorante.com.br/
