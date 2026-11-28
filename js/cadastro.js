@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var CHAVE_CONTAS = "marzio_contas";
+  var CHAVE_CONTAS = "marzio-contas";
   var form = document.getElementById("form-cadastro");
   var mensagem = document.getElementById("mensagem");
 
