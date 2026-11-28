@@ -1,8 +1,8 @@
 (function () {
   "use strict";
 
-  var CHAVE_CONTAS = "marzio_contas";
-  var CHAVE_SESSAO = "marzio_sessao";
+  var CHAVE_CONTAS = "marzio-contas";
+  var CHAVE_SESSAO = "marzio-sessao";
   var form = document.getElementById("form-login");
   var mensagem = document.getElementById("mensagem");
 
