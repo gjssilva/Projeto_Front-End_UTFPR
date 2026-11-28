@@ -199,9 +199,10 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.4rem); }
 
 .rodape .container {
   display: grid;
-  grid-template-columns: .5fr 1fr 1fr;
+  grid-template-columns: .5fr auto;
   gap: 2rem;
   padding-block: 3rem 2rem;
+  justify-content: center;
 }
 
 .rodape h2 { margin-bottom: .5rem; color: #fff; font-size: 1.3rem; }
